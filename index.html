@@ -1,67 +1,182 @@
+
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nicole's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body style="background-color: #F5F1EB; color: #2D3035;">
 
-    <p>
-        Welcome to my portfolio! Here you will find a collection of my work and projects
-        that showcase my skills and creativity. Feel free to explore and learn more about me.
-    </p>
+    <!-- Navigation -->
+    <header class="header" style="background-color: #263746;">
+        <nav class="navbar" style="background-color: #263746;">
+            <a href="#home" class="logo" style="color: #FFFFFF;">Nicole's Portfolio</a>
 
-    <strong>
-        My name is Nicole. I am a creative professional with a passion for design and innovation.
-    </strong>
+            <ul class="nav-links">
+                <li><a href="#home" style="color: #FFFFFF;">Home</a></li>
+                <li><a href="#about" style="color: #FFFFFF;">About Me</a></li>
+                <li><a href="#projects" style="color: #FFFFFF;">My Projects</a></li>
+                <li><a href="#contact" style="color: #FFFFFF;">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <hr>
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-color: #F5F1EB; color: #263746;">
+        <div class="hero-content">
+            <p class="intro-label" style="color: #B87552;">WELCOME TO MY PORTFOLIO</p>
 
-    <a href="photo.html" title="Photo Restoration">
-        <img src="PhotoRestoration.jpg"
-             alt="Photo Restoration"
-             width="400"
-             height="500">
-    </a>
+            <h1 style="color: #263746;">Creative Design &amp; Digital Projects</h1>
 
-    <hr>
+            <p style="color: #2D3035;">
+                Welcome to my portfolio! Explore my creative projects,
+                graphic designs, photo editing, and web design work.
+            </p>
 
-    <a href="car.html" title="Visit site about Luxury in Every Mile">
-        <img src="luxury-in-every-mile-ad-campaign-4-17-26-JPG.jpg"
-             alt="Luxury in Every Mile"
-             width="500"
-             height="500">
-    </a>
+            <a href="#projects" class="main-button" style="background-color: #B87552; color: #FFFFFF;">View My Work</a>
+        </div>
 
-    <hr>
+        <div class="hero-decoration">
+            <span style="background-color: #B87552;"></span>
+        </div>
+    </section>
 
-    <a href="vintage.html" title="Vintage Fashion Cover">
-        <img src="Vintage_Magazine_Cover.jpg"
-             alt="Vintage Fashion Cover"
-             width="400"
-             height="500">
-    </a>
+    <!-- About Me Section -->
+    <section id="about" class="about-section" style="background-color: #FFFFFF; color: #2D3035;">
+        <div class="section-heading">
+            <p class="section-label" style="color: #B87552;">GET TO KNOW ME</p>
+            <h2 style="color: #263746;">About Me</h2>
+        </div>
 
-    <hr>
+        <div class="about-content">
+            <p>
+                I'm a designer in training with an interest in graphic design,
+                web development, and digital creativity. I enjoy learning new
+                skills, experimenting with different styles, and bringing
+                creative ideas to life through design.
+            </p>
 
-    <a href="coffee.html" title="Coffee Shop">
-        <img src="Coffee_Ad.png"
-             alt="Coffee Shop"
-             width="500"
-             height="500">
-    </a>
+            <p>
+                This portfolio showcases some of my projects and the skills
+                I've been developing along the way.
+            </p>
+        </div>
+    </section>
 
-    <div class="footer">
-        <p>
-            &copy; 2026 Nicole's Portfolio. All rights reserved.
-            This is not a real site.
-        </p>
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section" style="background-color: #F5F1EB;">
+        <div class="section-heading">
+            <p class="section-label" style="color: #B87552;">MY CREATIVE WORK</p>
+            <h2 style="color: #263746;">Featured Projects</h2>
+            <p class="section-description" style="color: #777777;">
+                Take a look at some of my graphic design and creative projects.
+            </p>
+        </div>
+
+        <div class="project-grid">
+
+            <!-- Project 1 -->
+            <a href="photo.html" class="project-card" style="background-color: #FFFFFF; color: #2D3035;">
+                <div class="project-image">
+                    <img
+                        src="PhotoRestoration.jpg"
+                        alt="Photo restoration project"
+                        style="width: 100%; height: 300px; object-fit: contain;"
+                    >
+                </div>
+
+                <div class="project-info">
+                    <h3 style="color: #263746;">Photo Restoration</h3>
+                    <p style="color: #777777;">Photo editing and restoration project.</p>
+                    <span class="project-link" style="color: #B87552;">View Project →</span>
+                </div>
+            </a>
+
+            <!-- Project 2 -->
+            <a href="car.html" class="project-card" style="background-color: #FFFFFF; color: #2D3035;">
+                <div class="project-image">
+                    <img
+                        src="luxury-in-every-mile-ad-campaign-4-17-26-JPG.jpg"
+                        alt="Luxury in Every Mile automotive ad campaign"
+                        style="width: 100%; height: 300px; object-fit: contain;"
+                    >
+                </div>
+
+                <div class="project-info">
+                    <h3 style="color: #263746;">Automotive Ad Campaign</h3>
+                    <p style="color: #777777;">A luxury automotive advertising design.</p>
+                    <span class="project-link" style="color: #B87552;">View Project →</span>
+                </div>
+            </a>
+
+            <!-- Project 3 -->
+            <a href="vintage.html" class="project-card" style="background-color: #FFFFFF; color: #2D3035;">
+                <div class="project-image">
+                    <img
+                        src="Vintage_Magazine_Cover.jpg"
+                        alt="Vintage magazine cover design"
+                         style="width: 100%; height: 300px; object-fit: contain;"
+                    >
+                </div>
+
+                <div class="project-info">
+                    <h3 style="color: #263746;">Vintage Magazine Cover</h3>
+                    <p style="color: #777777;">A creative magazine cover design.</p>
+                    <span class="project-link" style="color: #B87552;">View Project →</span>
+                </div>
+            </a>
+
+            
+<!-- Project 4 -->
+<a href="coffee.html" class="project-card" style="background-color: #FFFFFF; color: #2D3035;">
+    <div class="project-image">
+        <img
+            src="Coffee_Ad.png"
+            alt="Coffee advertising design"
+            style="width: 100%; height: 200px; object-fit: contain;"
+        >
     </div>
 
-</body>
 
+                <div class="project-info">
+                    <h3 style="color: #263746;">Coffee Advertisement</h3>
+                    <p style="color: #777777;">A promotional design for a coffee brand.</p>
+                    <span class="project-link" style="color: #B87552;">View Project →</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section" style="background-color: #263746; color: #FFFFFF;">
+        <p class="section-label" style="color: #E4B99F;">LET'S CONNECT</p>
+        <h2 style="color: #FFFFFF;">Thanks for Visiting!</h2>
+
+        <p style="color: #E6E8EA;">
+            Thank you for taking the time to explore my portfolio.
+            Feel free to check out my projects and follow my creative journey.
+        </p>
+
+        <a
+            href="https://github.com/chicagamer85"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="main-button"
+            style="background-color: #B87552; color: #FFFFFF;"
+        >
+            Visit My GitHub
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="background-color: #1B2934; color: #D5D9DC;">
+        <p>© 2026 Nicole's Portfolio. All rights reserved.</p>
+        <p>This is not a real site.</p>
+    </footer>
+
+</body>
 </html>
